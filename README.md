@@ -1,32 +1,54 @@
 <div align="center">
 
-**BOBZ96　/　FOOTBALL SIMULATION MODDING**
+[![BobZ MegaPack CONMEBOL — 10 países, 2.593 clubes](bobz-conmebol.png)](https://github.com/BobZ96/BobZ-Expansion)
 
-# BobZ96
+# BobZ96 · Football Life & PES 2021
 
-**PES 2021 Â· Football Life Â· Powered by FL ModStudio**
+**Powered by [Matozanato’s FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues)**
 
-[![BobZ Expansion](https://img.shields.io/badge/BobZ-Expansion-166534)](https://github.com/BobZ96/BobZ-Expansion) [![Discord](https://img.shields.io/badge/Discord-FL_Mod_Studio-5865F2)](https://discord.gg/StQqtk3G3M)
+[English](#english) · [Português](#português) · [Español](#español)
+
+[BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) · [Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market) · [Discord](https://discord.gg/StQqtk3G3M)
 
 </div>
 
 ## English
 
-I develop competition rules, database expansion tools and football simulation systems. MegaPack CONMEBOL brought together 478 competitions and 7,494 clubs, with a focus on ten South American countries. [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) shares the engineering behind that project through native C code and practical guides. Start with a synthetic season and adapt it to your own pyramid.
+I build tools that let Football Life modders bring their own football systems into Master League. My starting point was Brazil, where a state league result can open a path to the national pyramid.
 
-## PortuguÃªs do Brasil
+**BobZ MegaPack CONMEBOL covers 2,593 clubs in ten countries.** The full world contains 7,494 clubs. The other 4,901 come from Matozanato’s GigaPack.
 
-Desenvolvo regulamentos, ferramentas de expansÃ£o de database e sistemas de simulaÃ§Ã£o de futebol. O MegaPack CONMEBOL reuniu 478 competiÃ§Ãµes e 7.494 clubes de dez paÃ­ses. O [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) compartilha essa engenharia com cÃ³digo C e guias prÃ¡ticos. Comece por uma temporada fictÃ­cia e adapte as regras Ã  sua pirÃ¢mide.
+- **[BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion)** — Explore the competition code, from state qualifiers to continental cups.
+- **[Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market)** — Explore how wages, playing time and finances can change a transfer decision. Experimental.
 
-## EspaÃ±ol
+**Special thanks to [Matozanato](https://github.com/Matozanato) and the [FL Mod Studio team](https://github.com/Matozanato/FootballLife-new-leagues).** Their research, editor and runtime made this expansion possible. Matozanato’s GigaPack provides the wider football world.
 
-Desarrollo reglamentos, herramientas de ampliaciÃ³n de bases de datos y sistemas de simulaciÃ³n de fÃºtbol. El MegaPack CONMEBOL reuniÃ³ 478 competiciones y 7.494 clubes de diez paÃ­ses. [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) comparte esa ingenierÃ­a mediante cÃ³digo C y guÃ­as prÃ¡cticas. Empieza con una temporada ficticia y adapta las reglas a tu pirÃ¡mide.
+## Português
 
-| Project Â· Projeto Â· Proyecto | Focus Â· Foco Â· Enfoque |
-|---|---|
-| [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) | League expansion Â· ExpansÃ£o de ligas Â· ExpansiÃ³n de ligas |
-| [Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market) | Experimental transfer market Â· Mercado experimental Â· Mercado experimental |
-| [FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues) | Original project Â· Projeto original Â· Proyecto original â€” Matozanato & contributors |
-| [Discord](https://discord.gg/StQqtk3G3M) | Downloads and support Â· Downloads e suporte Â· Descargas y soporte |
+Desenvolvo ferramentas para que a comunidade do Football Life possa recriar na Master Liga o futebol de cada país. Comecei pelo Brasil, onde uma campanha no estadual pode abrir caminho para a Série D.
 
-Thanks to Nissin, Pedro Mendes, juce, nesa24, Crow (KonEllin), SmokePatch and the international modding community.
+**O BobZ MegaPack CONMEBOL reúne 2.593 clubes de dez países.** O mundo completo tem 7.494 clubes. Os outros 4.901 vêm do GigaPack do Matozanato.
+
+- **[BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion/blob/engine/README.pt-BR.md)** — Conheça o código das competições, das vagas estaduais às copas continentais.
+- **[Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/README.pt-BR.md)** — Veja como salário, tempo de jogo e orçamento podem mudar uma negociação. Projeto experimental.
+
+**Agradecimento especial ao [Matozanato](https://github.com/Matozanato) e à equipe do [FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues).** A pesquisa, o editor e os módulos que desenvolveram tornaram a expansão possível. O GigaPack do Matozanato é a base do restante do mundo.
+
+## Español
+
+Desarrollo herramientas para que la comunidad de Football Life pueda recrear en la Liga Máster el fútbol de cada país. Empecé por Brasil, donde una buena campaña en un campeonato estatal puede dar acceso a la Série D.
+
+**BobZ MegaPack CONMEBOL reúne 2.593 clubes de diez países.** El mundo completo cuenta con 7.494 clubes. Los otros 4.901 provienen del GigaPack de Matozanato.
+
+- **[BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion/blob/engine/README.es.md)** — Descubre el código de las competiciones, desde la clasificación estatal hasta las copas continentales.
+- **[Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/README.es.md)** — Explora cómo el salario, los minutos de juego y el presupuesto pueden cambiar un fichaje. Proyecto experimental.
+
+**Un agradecimiento especial a [Matozanato](https://github.com/Matozanato) y al equipo de [FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues).** Su investigación, su editor y sus módulos hicieron posible esta expansión. El GigaPack de Matozanato aporta la base del resto del mundo.
+
+---
+
+**Community · Comunidade · Comunidad**
+
+[Nissin](https://github.com/nissindiaz) · [Pedro Mendes](https://github.com/Pmendes38) · juce & nesa24 (Sider) · Crow (KonEllin) · SmokePatch
+
+[Credits · Créditos](https://github.com/BobZ96/BobZ-Expansion#credits-and-terms) · [Downloads & support · Discord](https://discord.gg/StQqtk3G3M)
